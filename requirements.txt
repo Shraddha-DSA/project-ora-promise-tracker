@@ -1,0 +1,2 @@
+# No runtime dependencies: Python 3.10+ standard library only.
+# Optional: Ollama (https://ollama.com) for the local model; a GEMINI_API_KEY for the hosted model.

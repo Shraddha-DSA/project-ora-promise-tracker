@@ -1,0 +1,560 @@
+{
+ "wa_g001": [],
+ "wa_g002": [
+  {
+   "owner": "Ravi",
+   "counterparty": "Kite Launch",
+   "action": "Send the release build to QA",
+   "due_text": "by Thursday EOD",
+   "due": "2026-12-03T18:00:00+05:30",
+   "source_span": "I'll send the release build to QA by Thursday EOD.",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g003": [],
+ "wa_g004": [
+  {
+   "owner": "Dev",
+   "counterparty": "Kite Launch",
+   "action": "Push the login screen fix",
+   "due_text": "kal tak",
+   "due": "2026-12-02T23:59:00+05:30",
+   "source_span": "Main kal tak login screen ka fix push kar dunga.",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g005": [],
+ "wa_g006": [],
+ "wa_g007": [
+  {
+   "owner": "Tara",
+   "counterparty": "Ishaan",
+   "action": "Update the analytics events doc",
+   "due_text": null,
+   "due": null,
+   "source_span": "I'll take the analytics doc",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g008": [
+  {
+   "owner": "Ishaan",
+   "counterparty": "Tara",
+   "action": "Send the event list",
+   "due_text": "10 minute mein",
+   "due": "2026-12-01T09:25:00+05:30",
+   "source_span": "10 minute mein list bhej deta hun",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g009": [],
+ "wa_g010": [
+  {
+   "owner": "Kabir",
+   "counterparty": "Asha",
+   "action": "Close the rate limit bug",
+   "due_text": "parso tak",
+   "due": "2026-12-03T23:59:00+05:30",
+   "source_span": "rate limit wala bug mere paas hai, main parso tak close kar dunga",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g011": [
+  {
+   "owner": "Rohan",
+   "counterparty": "Kite Launch",
+   "action": "Send the store listing copy",
+   "due_text": "tomorrow",
+   "due": "2026-12-02T23:59:00+05:30",
+   "source_span": "Rohan will send the store listing copy tomorrow",
+   "confidence": 0.8
+  }
+ ],
+ "wa_g012": [],
+ "wa_g013": [
+  {
+   "owner": "Maya",
+   "counterparty": "Kite Launch",
+   "action": "Share the final icons",
+   "due_text": "before tomorrow's 5 PM standup",
+   "due": "2026-12-02T17:00:00+05:30",
+   "source_span": "I promise I'll share the final icons before tomorrow's 5 PM standup",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g014": [
+  {
+   "owner": "Neha",
+   "counterparty": "Kite Launch",
+   "action": "Start regression",
+   "due_text": "the moment the build lands",
+   "due": null,
+   "source_span": "I'll start regression the moment the build lands",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g015": [
+  {
+   "owner": "Ishaan",
+   "counterparty": "Kite Launch",
+   "action": "Share the dashboard link",
+   "due_text": "in 2 hours",
+   "due": "2026-12-01T13:00:00+05:30",
+   "source_span": "Will share the dashboard link in 2 hours.",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g016": [],
+ "wa_g017": [],
+ "wa_g018": [],
+ "wa_nk01": [],
+ "wa_nk02": [
+  {
+   "owner": "Kabir",
+   "counterparty": "Neha",
+   "action": "Send API test results",
+   "due_text": "kal subah tak",
+   "due": "2026-12-02T12:00:00+05:30",
+   "source_span": "Haan haan, bhej dunga",
+   "confidence": 0.95
+  }
+ ],
+ "wa_nk03": [],
+ "wa_nk04": [
+  {
+   "owner": "Kabir",
+   "counterparty": "Neha",
+   "action": "Keep the build ready",
+   "due_text": "kal tak",
+   "due": "2026-12-02T23:59:00+05:30",
+   "source_span": "Ready rakhunga",
+   "confidence": 0.9
+  }
+ ],
+ "wa_g019": [],
+ "wa_g020": [],
+ "wa_g041": [],
+ "wa_g042": [],
+ "wa_g043": [],
+ "wa_nk05": [
+  {
+   "owner": "Neha",
+   "counterparty": "Kabir",
+   "action": "Call to go over the test plan",
+   "due_text": "in 2 hours",
+   "due": "2026-12-01T18:10:00+05:30",
+   "source_span": "I'll call you in 2 hours to go over the test plan",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g044": [
+  {
+   "owner": "Ishaan",
+   "counterparty": "Kite Launch",
+   "action": "Drop the API docs link",
+   "due_text": "in five minutes",
+   "due": "2026-12-01T16:17:00+05:30",
+   "source_span": "I'll drop the API docs link here in five minutes.",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g045": [],
+ "em_01": [
+  {
+   "owner": "Asha",
+   "counterparty": "Ravi",
+   "action": "Send the signed vendor agreement",
+   "due_text": "by Wednesday",
+   "due": "2026-12-02T23:59:00+05:30",
+   "source_span": "I will send the signed vendor agreement by Wednesday",
+   "confidence": 0.95
+  }
+ ],
+ "wa_nk06": [],
+ "em_06": [
+  {
+   "owner": "Neha",
+   "counterparty": "Kabir",
+   "action": "Share the regression plan",
+   "due_text": "tomorrow morning",
+   "due": "2026-12-03T12:00:00+05:30",
+   "source_span": "I will share the regression plan tomorrow morning",
+   "confidence": 0.95
+  }
+ ],
+ "wa_ar01": [],
+ "wa_g046": [],
+ "wa_ar02": [],
+ "em_07": [],
+ "wa_ar03": [],
+ "wa_ar04": [
+  {
+   "owner": "Ravi",
+   "counterparty": "Asha",
+   "action": "Send the signed NDA",
+   "due_text": "by Friday",
+   "due": "2026-12-04T23:59:00+05:30",
+   "source_span": "I'll definitely send the signed NDA by Friday",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g021": [],
+ "wa_g022": [],
+ "wa_ar05": [],
+ "wa_g023": [],
+ "wa_g024": [],
+ "wa_td01": [],
+ "wa_td02": [
+  {
+   "owner": "Dev",
+   "counterparty": "Tara",
+   "action": "Call the vendor",
+   "due_text": "4 baje",
+   "due": "2026-12-02T16:00:00+05:30",
+   "source_span": "vendor ko 4 baje",
+   "confidence": 0.95
+  }
+ ],
+ "wa_nk07": [],
+ "em_02": [],
+ "em_03": [
+  {
+   "owner": "Ravi",
+   "counterparty": "Asha",
+   "action": "Countersign and return the vendor agreement",
+   "due_text": "Thursday EOD",
+   "due": "2026-12-03T18:00:00+05:30",
+   "source_span": "I'll countersign and return it by Thursday EOD.",
+   "confidence": 0.95
+  }
+ ],
+ "wa_md01": [],
+ "wa_md02": [
+  {
+   "owner": "Dev",
+   "counterparty": "Maya",
+   "action": "Export onboarding screens",
+   "due_text": "today",
+   "due": "2026-12-02T23:59:00+05:30",
+   "source_span": "I'll export onboarding today",
+   "confidence": 0.95
+  },
+  {
+   "owner": "Dev",
+   "counterparty": "Maya",
+   "action": "Export settings screens",
+   "due_text": "tomorrow",
+   "due": "2026-12-03T23:59:00+05:30",
+   "source_span": "settings tomorrow",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g047": [
+  {
+   "owner": "Dev",
+   "counterparty": "Kite Launch",
+   "action": "Review Maya's PR",
+   "due_text": "after lunch",
+   "due": null,
+   "source_span": "I'll review Maya's PR after lunch.",
+   "confidence": 0.95
+  }
+ ],
+ "em_08": [],
+ "wa_g025": [],
+ "em_09": [
+  {
+   "owner": "Tara",
+   "counterparty": "Dev",
+   "action": "Refund the duplicate payment",
+   "due_text": "within 3 business days",
+   "due": "2026-12-07T23:59:00+05:30",
+   "source_span": "Will refund within 3 business days.",
+   "confidence": 0.95
+  }
+ ],
+ "em_10": [],
+ "wa_ik01": [],
+ "wa_ik02": [],
+ "wa_ik03": [],
+ "wa_ik04": [],
+ "wa_g048": [],
+ "em_12": [],
+ "wa_g026": [],
+ "em_13": [],
+ "wa_td03": [],
+ "wa_td04": [],
+ "wa_g027": [],
+ "wa_g028": [],
+ "em_14": [],
+ "wa_md03": [],
+ "wa_nk08": [],
+ "wa_nk09": [],
+ "wa_nk10": [],
+ "em_15": [],
+ "wa_g049": [],
+ "wa_g050": [
+  {
+   "owner": "Ravi",
+   "counterparty": "Kabir",
+   "action": "Review the hotfix",
+   "due_text": "once it's up",
+   "due": null,
+   "source_span": "I'll review the hotfix once it's up",
+   "confidence": 0.95
+  }
+ ],
+ "em_16": [],
+ "wa_ar06": [],
+ "wa_ar07": [],
+ "em_17": [
+  {
+   "owner": "Ravi",
+   "counterparty": "Maya",
+   "action": "Approve the PR",
+   "due_text": "by tomorrow noon",
+   "due": "2026-12-04T12:00:00+05:30",
+   "source_span": "Will do, I'll approve it by tomorrow noon.",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g029": [],
+ "wa_g030": [
+  {
+   "owner": "Asha",
+   "counterparty": "Kite Launch",
+   "action": "Prepare the press note",
+   "due_text": "by Friday",
+   "due": "2026-12-04T23:59:00+05:30",
+   "source_span": "I'll prepare the press note by Friday",
+   "confidence": 0.95
+  }
+ ],
+ "em_11": [],
+ "wa_ik05": [],
+ "wa_td05": [],
+ "wa_td06": [],
+ "wa_td07": [
+  {
+   "owner": "Dev",
+   "counterparty": "Tara",
+   "action": "Send the receipt",
+   "due_text": "aaj shaam tak",
+   "due": "2026-12-03T18:00:00+05:30",
+   "source_span": "Haan, aaj shaam tak bhej dunga.",
+   "confidence": 0.95
+  }
+ ],
+ "wa_kd01": [],
+ "wa_kd02": [
+  {
+   "owner": "Kabir",
+   "counterparty": "Dev",
+   "action": "Review the code",
+   "due_text": "shaam tak",
+   "due": "2026-12-03T18:00:00+05:30",
+   "source_span": "Main shaam tak kar dunga.",
+   "confidence": 0.95
+  }
+ ],
+ "wa_g052": [],
+ "wa_g053": [],
+ "wa_g054": [
+  {
+   "owner": "Tara",
+   "counterparty": "Kite Launch",
+   "action": "Check the invoices",
+   "due_text": "kal tak",
+   "due": "2026-12-04T23:59:00+05:30",
+   "source_span": "Main dekh lungi, kal tak.",
+   "confidence": 0.95
+  }
+ ],
+ "ca_001": [],
+ "wa_g031": [],
+ "wa_md04": [],
+ "ca_002": [
+  {
+   "owner": "Asha",
+   "counterparty": "Meeting",
+   "action": "Send the revised budget",
+   "due_text": "by tomorrow morning",
+   "due": "2026-12-04T12:00:00+05:30",
+   "source_span": "I'll send the revised budget to everyone by tomorrow morning",
+   "confidence": 0.95
+  }
+ ],
+ "ca_003": [
+  {
+   "owner": "Ravi",
+   "counterparty": "Meeting",
+   "action": "Check the numbers",
+   "due_text": "once it arrives",
+   "due": null,
+   "source_span": "I'll check the numbers once it arrives",
+   "confidence": 0.85
+  }
+ ],
+ "ca_004": [
+  {
+   "owner": "Neha",
+   "counterparty": "Meeting",
+   "action": "Share the test report",
+   "due_text": "aaj shaam tak",
+   "due": "2026-12-03T18:00:00+05:30",
+   "source_span": "Main aaj shaam tak test report share kar dungi.",
+   "confidence": 0.95
+  }
+ ],
+ "ca_005": [],
+ "ca_006": [],
+ "ca_007": [],
+ "ca_008": [
+  {
+   "owner": "Kabir",
+   "counterparty": "Meeting",
+   "action": "Open the hotfix PR",
+   "due_text": "by tomorrow noon",
+   "due": "2026-12-04T12:00:00+05:30",
+   "source_span": "I'll open the hotfix PR by tomorrow noon",
+   "confidence": 0.95
+  },
+  {
+   "owner": "Kabir",
+   "counterparty": "Meeting",
+   "action": "Update the runbook",
+   "due_text": "by Monday",
+   "due": "2026-12-07T23:59:00+05:30",
+   "source_span": "I'll also update the runbook by Monday",
+   "confidence": 0.95
+  }
+ ],
+ "ca_009": [],
+ "ca_010": [],
+ "ca_011": [
+  {
+   "owner": "Maya",
+   "counterparty": "Meeting",
+   "action": "Email the final brand kit to the whole team",
+   "due_text": "by tomorrow evening",
+   "due": "2026-12-04T18:00:00+05:30",
+   "source_span": "I'll email the final brand kit to the whole team by tomorrow evening",
+   "confidence": 0.95
+  }
+ ],
+ "ca_012": [],
+ "ca_013": [],
+ "ca_014": [
+  {
+   "owner": "Dev",
+   "counterparty": "Meeting",
+   "action": "Fix the dark mode bug",
+   "due_text": "by Friday EOD",
+   "due": "2026-12-04T18:00:00+05:30",
+   "source_span": "I'll fix the dark mode bug by Friday EOD",
+   "confidence": 0.95
+  }
+ ],
+ "ca_015": [],
+ "ca_016": [],
+ "ca_017": [],
+ "ca_018": [
+  {
+   "owner": "Ishaan",
+   "counterparty": "Meeting",
+   "action": "Write the postmortem template and share a draft",
+   "due_text": "next Wednesday",
+   "due": "2026-12-09T23:59:00+05:30",
+   "source_span": "I'll own the postmortem template and share a draft next Wednesday",
+   "confidence": 0.95
+  }
+ ],
+ "ca_019": [],
+ "ca_020": [],
+ "ca_021": [],
+ "ca_022": [],
+ "ca_023": [],
+ "ca_024": [],
+ "ca_025": [],
+ "ca_026": [],
+ "ca_027": [],
+ "ca_028": [
+  {
+   "owner": "Dev",
+   "counterparty": "Neha",
+   "action": "Send the screenshots of the dark mode bug",
+   "due_text": "aaj raat tak",
+   "due": "2026-12-03T23:59:00+05:30",
+   "source_span": "Haan bhej dunga, aaj raat tak.",
+   "confidence": 0.95
+  }
+ ],
+ "ca_029": [],
+ "ca_030": [
+  {
+   "owner": "Asha",
+   "counterparty": "Meeting",
+   "action": "Follow up with Rohan",
+   "due_text": "tonight",
+   "due": "2026-12-03T23:59:00+05:30",
+   "source_span": "I'll follow up with him tonight",
+   "confidence": 0.95
+  }
+ ],
+ "ca_031": [
+  {
+   "owner": "Ishaan",
+   "counterparty": "Meeting",
+   "action": "Send the dashboard numbers",
+   "due_text": "after the call",
+   "due": null,
+   "source_span": "I'll send the dashboard numbers after the call",
+   "confidence": 0.95
+  }
+ ],
+ "ca_032": [],
+ "ca_033": [],
+ "ca_034": [],
+ "ca_035": [],
+ "wa_ar08": [
+  {
+   "owner": "Ravi",
+   "counterparty": "Asha",
+   "action": "Share the metrics summary",
+   "due_text": "by tomorrow",
+   "due": "2026-12-04T23:59:00+05:30",
+   "source_span": "I'll share the metrics summary by tomorrow",
+   "confidence": 0.95
+  }
+ ],
+ "em_18": [],
+ "wa_ar09": [],
+ "wa_g032": [],
+ "em_04": [],
+ "wa_td08": [],
+ "em_05": [],
+ "wa_g033": [],
+ "wa_kd03": [],
+ "wa_g034": [],
+ "em_19": [],
+ "wa_g035": [],
+ "wa_g036": [],
+ "wa_nd01": [],
+ "wa_kd04": [],
+ "wa_kd05": [],
+ "wa_g057": [],
+ "wa_g058": [],
+ "em_20": [],
+ "wa_g059": [],
+ "wa_g060": [],
+ "em_21": [],
+ "wa_g037": [],
+ "wa_g038": [],
+ "wa_g039": [],
+ "wa_g040": [],
+ "wa_g055": [],
+ "em_22": [],
+ "wa_g051": [],
+ "wa_g056": [],
+ "em_23": []
+}

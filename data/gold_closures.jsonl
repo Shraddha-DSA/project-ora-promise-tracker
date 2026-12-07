@@ -1,0 +1,43 @@
+{"message_id": "wa_g009", "status": "done", "source_span": "Here you go", "new_due": null, "closure_id": "C001", "target_promise_id": "P004"}
+{"message_id": "wa_g018", "status": "done", "source_span": "Dashboard is live", "new_due": null, "closure_id": "C002", "target_promise_id": "P009"}
+{"message_id": "wa_g045", "status": "done", "source_span": "API docs", "new_due": null, "closure_id": "C003", "target_promise_id": "P013"}
+{"message_id": "wa_nk06", "status": "done", "source_span": "Call ho gaya", "new_due": null, "closure_id": "C004", "target_promise_id": "P012"}
+{"message_id": "wa_g021", "status": "done", "source_span": "Push ho gaya", "new_due": null, "closure_id": "C005", "target_promise_id": "P002"}
+{"message_id": "wa_g022", "status": "done", "source_span": "Analytics doc updated", "new_due": null, "closure_id": "C006", "target_promise_id": "P003"}
+{"message_id": "wa_ar05", "status": "done", "source_span": "Reviewed", "new_due": null, "closure_id": "C007", "target_promise_id": "P016"}
+{"message_id": "wa_nk07", "status": "done", "source_span": "Results bhej diye", "new_due": null, "closure_id": "C008", "target_promise_id": "P010"}
+{"message_id": "em_02", "status": "done", "source_span": "signed copy attached", "new_due": null, "closure_id": "C009", "target_promise_id": "P014"}
+{"message_id": "wa_g025", "status": "rescheduled", "source_span": "I'll finish it Friday instead of tomorrow", "new_due": "2026-12-04T23:59:00+05:30", "closure_id": "C010", "target_promise_id": "P005"}
+{"message_id": "wa_g048", "status": "done", "source_span": "Reviewed Maya's PR", "new_due": null, "closure_id": "C011", "target_promise_id": "P022"}
+{"message_id": "wa_g026", "status": "done", "source_span": "Icons are done, zip attached", "new_due": null, "closure_id": "C012", "target_promise_id": "P007"}
+{"message_id": "wa_td03", "status": "done", "source_span": "Vendor se baat ho gayi", "new_due": null, "closure_id": "C013", "target_promise_id": "P018"}
+{"message_id": "wa_g027", "status": "done", "source_span": "Rohan's listing copy is in the store console now", "new_due": null, "closure_id": "C014", "target_promise_id": "P006"}
+{"message_id": "wa_md03", "status": "done", "source_span": "Done, sent!", "new_due": null, "closure_id": "C015", "target_promise_id": "P020"}
+{"message_id": "wa_nk08", "status": "done", "source_span": "Build ready hai", "new_due": null, "closure_id": "C016", "target_promise_id": "P011"}
+{"message_id": "wa_ar07", "status": "rescheduled", "source_span": "Will send by Monday instead", "new_due": "2026-12-07T23:59:00+05:30", "closure_id": "C017", "target_promise_id": "P017"}
+{"message_id": "wa_g029", "status": "done", "source_span": "Regression plan is in the shared folder", "new_due": null, "closure_id": "C018", "target_promise_id": "P015"}
+{"message_id": "em_11", "status": "cancelled", "source_span": "No need for the audit summary anymore", "new_due": null, "closure_id": "C019", "target_promise_id": "P024"}
+{"message_id": "wa_ik05", "status": "cancelled", "source_span": "Forget the logging bug, we're dropping that module", "new_due": null, "closure_id": "C020", "target_promise_id": "P025"}
+{"message_id": "wa_td05", "status": "done", "source_span": "Approval mil gaya, payment release ho gaya", "new_due": null, "closure_id": "C021", "target_promise_id": "P027"}
+{"message_id": "wa_g031", "status": "cancelled", "source_span": "Scratch the press note, the comms agency has taken it over", "new_due": null, "closure_id": "C022", "target_promise_id": "P031"}
+{"message_id": "wa_md04", "status": "done", "source_span": "Sent bro", "new_due": null, "closure_id": "C023", "target_promise_id": "P021"}
+{"message_id": "ca_025", "status": "cancelled", "source_span": "cancel my earlier promise about the budget", "new_due": null, "closure_id": "C024", "target_promise_id": "P035"}
+{"message_id": "ca_026", "status": "cancelled", "source_span": "I don't need to check any numbers", "new_due": null, "closure_id": "C025", "target_promise_id": "P036"}
+{"message_id": "em_18", "status": "done", "source_span": "RC1 is on the shared drive", "new_due": null, "closure_id": "C026", "target_promise_id": "P001"}
+{"message_id": "wa_ar09", "status": "cancelled", "source_span": "I was going to send the metrics, but don't wait for me", "new_due": null, "closure_id": "C027", "target_promise_id": "P047"}
+{"message_id": "wa_g032", "status": "done", "source_span": "regression started", "new_due": null, "closure_id": "C028", "target_promise_id": "P008"}
+{"message_id": "em_04", "status": "done", "source_span": "Countersigned copy attached", "new_due": null, "closure_id": "C029", "target_promise_id": "P019"}
+{"message_id": "wa_td08", "status": "done", "source_span": "done bro", "new_due": null, "closure_id": "C030", "target_promise_id": "P032"}
+{"message_id": "wa_g033", "status": "done", "source_span": "Test report share kar diya", "new_due": null, "closure_id": "C031", "target_promise_id": "P037"}
+{"message_id": "wa_kd03", "status": "done", "source_span": "Review kar diya", "new_due": null, "closure_id": "C032", "target_promise_id": "P033"}
+{"message_id": "em_19", "status": "rescheduled", "source_span": "the dark mode deadline has moved to Monday", "new_due": "2026-12-07T23:59:00+05:30", "closure_id": "C033", "target_promise_id": "P041"}
+{"message_id": "wa_nd01", "status": "done", "source_span": "Screenshots bhej diye", "new_due": null, "closure_id": "C034", "target_promise_id": "P044"}
+{"message_id": "em_20", "status": "done", "source_span": "the staging credentials are in the vault, access granted", "new_due": null, "closure_id": "C035", "target_promise_id": "P026"}
+{"message_id": "wa_g037", "status": "done", "source_span": "Hotfix PR is up", "new_due": null, "closure_id": "C036", "target_promise_id": "P039"}
+{"message_id": "wa_g038", "status": "done", "source_span": "Rate limit bug closed", "new_due": null, "closure_id": "C037", "target_promise_id": "P005"}
+{"message_id": "wa_g039", "status": "done", "source_span": "Dark mode bug fixed", "new_due": null, "closure_id": "C038", "target_promise_id": "P041"}
+{"message_id": "wa_g055", "status": "done", "source_span": "Approved Maya's PR", "new_due": null, "closure_id": "C039", "target_promise_id": "P030"}
+{"message_id": "em_22", "status": "done", "source_span": "signed NDA attached", "new_due": null, "closure_id": "C040", "target_promise_id": "P017"}
+{"message_id": "wa_g051", "status": "done", "source_span": "Hotfix reviewed and approved", "new_due": null, "closure_id": "C041", "target_promise_id": "P029"}
+{"message_id": "wa_g056", "status": "done", "source_span": "Invoices check ho gaye", "new_due": null, "closure_id": "C042", "target_promise_id": "P034"}
+{"message_id": "em_23", "status": "done", "source_span": "final brand kit attached", "new_due": null, "closure_id": "C043", "target_promise_id": "P040"}

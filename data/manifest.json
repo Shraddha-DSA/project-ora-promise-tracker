@@ -1,0 +1,51 @@
+{
+  "message_count": 160,
+  "promise_count": 47,
+  "closure_event_count": 43,
+  "sources": {
+    "whatsapp": 102,
+    "email": 23,
+    "call": 35
+  },
+  "threads": 14,
+  "call_utterances": 35,
+  "call_span_seconds": 440,
+  "closure_status": {
+    "done": 34,
+    "rescheduled": 3,
+    "cancelled": 6
+  },
+  "cross_source_closures": 10,
+  "promise_tag_counts": {
+    "relative_date": 31,
+    "hinglish": 13,
+    "resolves_unowned": 1,
+    "relative_time": 5,
+    "proxy": 1,
+    "event_trigger": 6,
+    "dropped_subject": 2,
+    "context_due": 2,
+    "context_action": 8,
+    "code_mixed": 1,
+    "multi_promise": 4,
+    "elliptical": 1,
+    "absolute_date": 1,
+    "collective_we": 1
+  },
+  "negative_tag_counts": {
+    "hedge": 8,
+    "unowned": 4,
+    "third_party_plan": 2,
+    "sarcasm": 3,
+    "closing_neg": 3,
+    "reschedule": 3,
+    "not_a_commitment": 1,
+    "self_cancel": 1,
+    "request": 9,
+    "hinglish": 2,
+    "cancel_msg": 1,
+    "third_party_prediction": 1
+  },
+  "hinglish_message_count": 16,
+  "synthetic": true
+}

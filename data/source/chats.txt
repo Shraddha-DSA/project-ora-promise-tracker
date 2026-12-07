@@ -1,0 +1,352 @@
+# Authoring source for the Kite Launch corpus (synthetic, consent-safe). Build with:  python data/build_dataset.py
+# Format: see data/annotation_guide.md. Times are Asia/Kolkata. 2026-12-01 is a Tuesday.
+# P = promise, N = hard negative (tags), C = closure event (done|cancelled|rescheduled), R = reply/attachments/subject
+
+THREAD wa_kite_launch | source=whatsapp
+M wa_g001 | 2026-12-01 09:02 | Asha > Kite Launch | Good morning team. The release candidate goes out Friday, so I need an owner for every checklist item today.
+M wa_g002 | 2026-12-01 09:05 | Ravi > Kite Launch | I'll send the release build to QA by Thursday EOD.
+  P rav_build | owner=Ravi | to=Kite Launch | action=Send release build to QA | due=2026-12-03T18:00 | due_text=by Thursday EOD | span=I'll send the release build to QA by Thursday EOD | tags=relative_date
+M wa_g003 | 2026-12-01 09:06 | Neha > Kite Launch | Thursday works. Please include the changelog.
+M wa_g004 | 2026-12-01 09:08 | Dev > Kite Launch | Main kal tak login screen ka fix push kar dunga.
+  P dev_login | owner=Dev | to=Kite Launch | action=Push login screen fix | due=2026-12-02T23:59 | due_text=kal tak | span=Main kal tak login screen ka fix push kar dunga | tags=hinglish,relative_date
+M wa_g005 | 2026-12-01 09:10 | Maya > Kite Launch | I'll try to get the icons done today, no guarantees.
+  N tags=hedge
+M wa_g006 | 2026-12-01 09:12 | Ishaan > Kite Launch | Someone should update the analytics events doc.
+  N tags=unowned
+M wa_g007 | 2026-12-01 09:13 | Tara > Kite Launch | I'll take the analytics doc. Ishaan, drop me the event list when you can.
+  P tar_doc | owner=Tara | to=Kite Launch | action=Update analytics events doc | due= | due_text= | span=I'll take the analytics doc | tags=resolves_unowned
+M wa_g008 | 2026-12-01 09:15 | Ishaan > Tara | Haan, 10 minute mein list bhej deta hun.
+  P ish_list | owner=Ishaan | to=Tara | action=Send event list | due=2026-12-01T09:25 | due_text=10 minute mein | span=10 minute mein list bhej deta hun | tags=hinglish,relative_time
+M wa_g009 | 2026-12-01 09:26 | Ishaan > Tara | Here you go.
+  R att=analytics_events.csv
+  C done | target=ish_list | span=Here you go
+M wa_g010 | 2026-12-01 09:40 | Kabir > Asha | Asha, rate limit wala bug mere paas hai, main parso tak close kar dunga.
+  P kab_rate | owner=Kabir | to=Asha | action=Close API rate limit bug | due=2026-12-03T23:59 | due_text=parso tak | span=main parso tak close kar dunga | tags=hinglish,relative_date
+M wa_g011 | 2026-12-01 09:44 | Asha > Kite Launch | Rohan will send the store listing copy tomorrow, I'll make sure of it.
+  P ash_rohan | owner=Asha | to=Kite Launch | action=Ensure Rohan sends store listing copy | due=2026-12-02T23:59 | due_text=tomorrow | span=Rohan will send the store listing copy tomorrow, I'll make sure of it | tags=proxy,relative_date
+M wa_g012 | 2026-12-01 09:50 | Dev > Kite Launch | Rohan will probably join the call late.
+  N tags=third_party_plan
+M wa_g013 | 2026-12-01 10:20 | Maya > Kite Launch | I promise I'll share the final icons before tomorrow's 5 PM standup.
+  P may_icons | owner=Maya | to=Kite Launch | action=Share final icons | due=2026-12-02T17:00 | due_text=before tomorrow's 5 PM standup | span=I promise I'll share the final icons before tomorrow's 5 PM standup | tags=relative_date
+M wa_g014 | 2026-12-01 10:32 | Neha > Kite Launch | I'll start regression the moment the build lands.
+  P neh_reg | owner=Neha | to=Kite Launch | action=Start regression testing when build arrives | due= | due_text= | span=I'll start regression the moment the build lands | tags=event_trigger
+M wa_g015 | 2026-12-01 11:00 | Ishaan > Kite Launch | Will share the dashboard link in 2 hours.
+  P ish_dash | owner=Ishaan | to=Kite Launch | action=Share dashboard link | due=2026-12-01T13:00 | due_text=in 2 hours | span=Will share the dashboard link in 2 hours | tags=relative_time,dropped_subject
+M wa_g016 | 2026-12-01 11:20 | Tara > Kite Launch | Sure, I'll finish the entire billing migration before lunch. Totally realistic.
+  N tags=sarcasm
+M wa_g017 | 2026-12-01 12:15 | Neha > Kite Launch | Done with lunch, back in 10.
+  N tags=closing_neg
+M wa_g018 | 2026-12-01 13:02 | Ishaan > Kite Launch | Dashboard is live: https://dash.kite.example/rc1
+  C done | target=ish_dash | span=Dashboard is live
+M wa_g019 | 2026-12-01 15:45 | Ravi > Kite Launch | Can someone confirm the staging URL?
+M wa_g020 | 2026-12-01 15:50 | Kabir > Kite Launch | Staging URL is staging.kite.example.
+M wa_g041 | 2026-12-01 16:00 | Asha > Kite Launch | Reminder: standup moved to 10 tomorrow.
+M wa_g042 | 2026-12-01 16:05 | Neha > Kite Launch | Noted.
+M wa_g043 | 2026-12-01 16:10 | Kabir > Kite Launch | Can anyone share the API docs link?
+M wa_g044 | 2026-12-01 16:12 | Ishaan > Kite Launch | I'll drop the API docs link here in five minutes.
+  P ish_docs | owner=Ishaan | to=Kite Launch | action=Share API docs link | due=2026-12-01T16:17 | due_text=in five minutes | span=I'll drop the API docs link here in five minutes | tags=relative_time
+M wa_g045 | 2026-12-01 16:15 | Ishaan > Kite Launch | API docs: https://docs.kite.example/api
+  C done | target=ish_docs | span=API docs
+M wa_g046 | 2026-12-02 09:30 | Asha > Kite Launch | Standup in 10 mins, please join.
+M wa_g021 | 2026-12-02 10:15 | Dev > Kite Launch | Push ho gaya, PR #42 dekh lo.
+  R reply=wa_g004
+  C done | target=dev_login | span=Push ho gaya
+M wa_g022 | 2026-12-02 10:40 | Tara > Kite Launch | Analytics doc updated, link is in the wiki.
+  C done | target=tar_doc | span=Analytics doc updated
+M wa_g023 | 2026-12-02 11:05 | Neha > Asha | Did Rohan send the listing copy yet?
+M wa_g024 | 2026-12-02 11:09 | Asha > Neha | Not yet, I'm chasing him.
+  N tags=closing_neg
+M wa_g047 | 2026-12-02 13:20 | Dev > Kite Launch | I'll review Maya's PR after lunch.
+  P dev_pr_review | owner=Dev | to=Kite Launch | action=Review Maya's PR | due= | due_text= | span=I'll review Maya's PR after lunch | tags=event_trigger
+M wa_g025 | 2026-12-02 14:10 | Kabir > Kite Launch | Rate limit fix is slipping, I'll finish it Friday instead of tomorrow.
+  N tags=reschedule
+  C rescheduled | target=kab_rate | new_due=2026-12-04T23:59 | span=I'll finish it Friday instead of tomorrow
+M wa_g048 | 2026-12-02 15:45 | Dev > Kite Launch | Reviewed Maya's PR, left two comments.
+  C done | target=dev_pr_review | span=Reviewed Maya's PR
+M wa_g026 | 2026-12-02 16:20 | Maya > Kite Launch | Icons are done, zip attached.
+  R att=icons_final.zip
+  C done | target=may_icons | span=Icons are done, zip attached
+M wa_g027 | 2026-12-02 17:05 | Asha > Kite Launch | Rohan's listing copy is in the store console now.
+  C done | target=ash_rohan | span=Rohan's listing copy is in the store console now
+M wa_g028 | 2026-12-02 17:10 | Ravi > Kite Launch | Sent you the calendar invite for Monday's retro.
+  N tags=closing_neg
+M wa_g029 | 2026-12-03 10:50 | Neha > Kite Launch | Regression plan is in the shared folder.
+  C done | target=neh_plan | span=Regression plan is in the shared folder
+M wa_g030 | 2026-12-03 11:00 | Asha > Kite Launch | I'll prepare the press note by Friday.
+  P ash_press | owner=Asha | to=Kite Launch | action=Prepare press note | due=2026-12-04T23:59 | due_text=by Friday | span=I'll prepare the press note by Friday | tags=relative_date
+M wa_g049 | 2026-12-03 09:30 | Kabir > Kite Launch | Can I get a review on the hotfix?
+M wa_g050 | 2026-12-03 09:35 | Ravi > Kite Launch | Yes, I'll review the hotfix once it's up.
+  P rav_hotfix_review | owner=Ravi | to=Kabir | action=Review hotfix PR | due= | due_text= | span=I'll review the hotfix once it's up | tags=event_trigger,context_action
+M wa_g052 | 2026-12-03 14:00 | Maya > Kite Launch | I'll be offline from 2 to 3.
+  N tags=not_a_commitment
+M wa_g053 | 2026-12-03 14:25 | Asha > Kite Launch | Invoices kaun check karega?
+M wa_g054 | 2026-12-03 14:30 | Tara > Kite Launch | Main dekh lungi, kal tak.
+  P tar_invcheck | owner=Tara | to=Kite Launch | action=Check invoices | due=2026-12-04T23:59 | due_text=kal tak | span=Main dekh lungi, kal tak | tags=hinglish,context_action,relative_date
+M wa_g031 | 2026-12-03 15:00 | Asha > Kite Launch | Scratch the press note, the comms agency has taken it over.
+  C cancelled | target=ash_press | span=Scratch the press note, the comms agency has taken it over
+M wa_g032 | 2026-12-03 17:00 | Neha > Kite Launch | Got Ravi's email, regression started.
+  C done | target=neh_reg | span=regression started
+M wa_g033 | 2026-12-03 17:30 | Neha > Kite Launch | Test report share kar diya, folder mein hai.
+  C done | target=neh_report | span=Test report share kar diya
+M wa_g034 | 2026-12-03 18:30 | Tara > Kite Launch | I'll send the draft tomorrow—actually, no, cancel that.
+  N tags=self_cancel
+M wa_g035 | 2026-12-03 19:00 | Kabir > Kite Launch | Can we freeze the build tonight?
+M wa_g036 | 2026-12-03 19:05 | Ravi > Kite Launch | Freeze is fine with me.
+M wa_g037 | 2026-12-04 11:15 | Kabir > Kite Launch | Hotfix PR is up: #57.
+  C done | target=kab_pr | span=Hotfix PR is up
+M wa_g038 | 2026-12-04 11:20 | Kabir > Kite Launch | Rate limit bug closed, the fix is merged to main.
+  C done | target=kab_rate | span=Rate limit bug closed
+M wa_g039 | 2026-12-04 11:30 | Dev > Kite Launch | Dark mode bug fixed, PR #58 is up.
+  C done | target=dev_dark | span=Dark mode bug fixed
+M wa_g051 | 2026-12-04 12:30 | Ravi > Kite Launch | Hotfix reviewed and approved.
+  C done | target=rav_hotfix_review | span=Hotfix reviewed and approved
+M wa_g055 | 2026-12-04 11:50 | Ravi > Maya | Approved Maya's PR.
+  C done | target=rav_approve | span=Approved Maya's PR
+M wa_g056 | 2026-12-04 15:00 | Tara > Kite Launch | Invoices check ho gaye, sab theek hai.
+  C done | target=tar_invcheck | span=Invoices check ho gaye
+M wa_g040 | 2026-12-04 11:45 | Maya > Kite Launch | Brand kit is almost done.
+M wa_g057 | 2026-12-04 09:00 | Neha > Kite Launch | Maybe we can finish the remaining checklist next week.
+  N tags=hedge
+M wa_g058 | 2026-12-04 09:05 | Maya > Kite Launch | I might be able to join the retro remotely.
+  N tags=hedge
+M wa_g059 | 2026-12-04 09:10 | Ishaan > Kite Launch | We should document this decision.
+  N tags=unowned
+M wa_g060 | 2026-12-04 09:12 | Asha > Kite Launch | Great work everyone!
+
+THREAD wa_neha_kabir | source=whatsapp
+M wa_nk01 | 2026-12-01 14:02 | Neha > Kabir | Kabir, kal subah tak API tests ke results bhej dena please.
+  N tags=request
+M wa_nk02 | 2026-12-01 14:05 | Kabir > Neha | Haan haan, bhej dunga.
+  R reply=wa_nk01
+  P kab_tests | owner=Kabir | to=Neha | action=Send API test results | due=2026-12-02T12:00 | due_text= | span=bhej dunga | tags=hinglish,context_due,context_action
+M wa_nk03 | 2026-12-01 15:30 | Neha > Kabir | Tum kal tak build ready rakhna, warna release slip ho jayega.
+  N tags=request
+M wa_nk04 | 2026-12-01 15:33 | Kabir > Neha | Ready rakhunga, tension mat lo.
+  P kab_ready | owner=Kabir | to=Neha | action=Keep build ready | due=2026-12-02T23:59 | due_text= | span=Ready rakhunga | tags=hinglish,context_due,context_action
+M wa_nk05 | 2026-12-01 16:10 | Neha > Kabir | Aur sun, I'll call you in 2 hours to go over the test plan.
+  P neh_call | owner=Neha | to=Kabir | action=Call Kabir about test plan | due=2026-12-01T18:10 | due_text=in 2 hours | span=I'll call you in 2 hours to go over the test plan | tags=code_mixed,relative_time
+M wa_nk06 | 2026-12-01 18:25 | Neha > Kabir | Call ho gaya, notes mail kar diye.
+  C done | target=neh_call | span=Call ho gaya
+M wa_nk07 | 2026-12-02 11:30 | Kabir > Neha | Results bhej diye, doc check kar lena.
+  R reply=wa_nk02 | att=api_results.pdf
+  C done | target=kab_tests | span=Results bhej diye
+M wa_nk08 | 2026-12-02 20:10 | Kabir > Neha | Build ready hai.
+  C done | target=kab_ready | span=Build ready hai
+M wa_nk09 | 2026-12-03 09:00 | Kabir > Neha | Koshish karunga aaj raat tak test data upload karne ki.
+  N tags=hedge,hinglish
+M wa_nk10 | 2026-12-03 09:04 | Neha > Kabir | Okay, jo ho sake karo.
+
+THREAD wa_asha_ravi | source=whatsapp
+M wa_ar01 | 2026-12-02 09:30 | Asha > Ravi | Can you review the vendor agreement before it goes out?
+M wa_ar02 | 2026-12-02 09:32 | Ravi > Asha | Sure, will do.
+  R reply=wa_ar01
+  P rav_review | owner=Ravi | to=Asha | action=Review vendor agreement | due= | due_text= | span=will do | tags=context_action
+M wa_ar03 | 2026-12-02 09:50 | Asha > Ravi | Also please send me the signed NDA by Friday.
+  N tags=request
+M wa_ar04 | 2026-12-02 09:52 | Ravi > Asha | I'll definitely send the signed NDA by Friday.
+  P rav_nda | owner=Ravi | to=Asha | action=Send signed NDA | due=2026-12-04T23:59 | due_text=by Friday | span=I'll definitely send the signed NDA by Friday | tags=relative_date
+M wa_ar05 | 2026-12-02 11:00 | Ravi > Asha | Reviewed, a couple of comments in the doc.
+  C done | target=rav_review | span=Reviewed
+M wa_ar06 | 2026-12-03 10:00 | Asha > Ravi | Ravi, any luck with the signed NDA?
+M wa_ar07 | 2026-12-03 10:05 | Ravi > Asha | Not yet, it's with legal. Will send by Monday instead.
+  R reply=wa_ar06
+  N tags=reschedule
+  C rescheduled | target=rav_nda | new_due=2026-12-07T23:59 | span=Will send by Monday instead
+M wa_ar08 | 2026-12-03 15:30 | Ravi > Asha | I'll share the metrics summary by tomorrow.
+  P rav_metrics | owner=Ravi | to=Asha | action=Share metrics summary | due=2026-12-04T23:59 | due_text=by tomorrow | span=I'll share the metrics summary by tomorrow | tags=relative_date
+M wa_ar09 | 2026-12-03 17:00 | Ravi > Asha | I was going to send the metrics, but don't wait for me, Ishaan has them.
+  N tags=cancel_msg
+  C cancelled | target=rav_metrics | span=I was going to send the metrics, but don't wait for me
+
+THREAD wa_tara_dev | source=whatsapp
+M wa_td01 | 2026-12-02 11:15 | Tara > Dev | Dev, vendor ko invoice ka status bata dena aaj.
+  N tags=request
+M wa_td02 | 2026-12-02 11:18 | Dev > Tara | Okay, vendor ko 4 baje call karunga.
+  P dev_vendor | owner=Dev | to=Tara | action=Call vendor about invoice status | due=2026-12-02T16:00 | due_text=4 baje | span=vendor ko 4 baje call karunga | tags=hinglish,relative_time
+M wa_td03 | 2026-12-02 16:35 | Dev > Tara | Vendor se baat ho gayi, invoice kal tak aa jayega.
+  N tags=third_party_prediction
+  C done | target=dev_vendor | span=Vendor se baat ho gayi
+M wa_td04 | 2026-12-02 17:00 | Tara > Dev | Great. Main kal tak payment approval karwa dungi.
+  P tar_pay | owner=Tara | to=Dev | action=Get payment approved | due=2026-12-03T23:59 | due_text=kal tak | span=Main kal tak payment approval karwa dungi | tags=hinglish,relative_date
+M wa_td05 | 2026-12-03 12:00 | Tara > Dev | Approval mil gaya, payment release ho gaya.
+  C done | target=tar_pay | span=Approval mil gaya, payment release ho gaya
+M wa_td06 | 2026-12-03 12:10 | Tara > Dev | Receipt bhi bhej dena.
+  N tags=request
+M wa_td07 | 2026-12-03 12:12 | Dev > Tara | Haan, aaj shaam tak bhej dunga.
+  P dev_receipt | owner=Dev | to=Tara | action=Send receipt | due=2026-12-03T18:00 | due_text=aaj shaam tak | span=aaj shaam tak bhej dunga | tags=hinglish,relative_date,context_action
+M wa_td08 | 2026-12-03 17:20 | Dev > Tara | done bro
+  R att=receipt.jpg
+  C done | target=dev_receipt | span=done bro
+
+THREAD wa_maya_dev | source=whatsapp
+M wa_md01 | 2026-12-02 13:00 | Maya > Dev | Can you export the onboarding screens and also the settings screens?
+M wa_md02 | 2026-12-02 13:02 | Dev > Maya | I'll export onboarding today and settings tomorrow.
+  P dev_onb | owner=Dev | to=Maya | action=Export onboarding screens | due=2026-12-02T23:59 | due_text=today | span=I'll export onboarding today | tags=multi_promise,relative_date
+  P dev_set | owner=Dev | to=Maya | action=Export settings screens | due=2026-12-03T23:59 | due_text=tomorrow | span=settings tomorrow | tags=multi_promise,relative_date
+M wa_md03 | 2026-12-02 18:30 | Dev > Maya | Done, sent!
+  R att=onboarding_screens.zip
+  C done | target=dev_onb | span=Done, sent!
+M wa_md04 | 2026-12-03 15:00 | Dev > Maya | Sent bro
+  R att=settings_screens.zip
+  C done | target=dev_set | span=Sent bro
+
+THREAD wa_ishaan_kabir | source=whatsapp
+M wa_ik01 | 2026-12-02 15:00 | Ishaan > Kabir | Can you also fix the logging bug before release?
+M wa_ik02 | 2026-12-02 15:02 | Kabir > Ishaan | Yeah sure, I'll fix the logging bug, the whole backend, everything by tonight 🙄
+  N tags=sarcasm
+M wa_ik03 | 2026-12-02 15:03 | Ishaan > Kabir | lol. just the logging bug please
+M wa_ik04 | 2026-12-02 15:05 | Kabir > Ishaan | Fine, logging fix kal tak.
+  P kab_log | owner=Kabir | to=Ishaan | action=Fix logging bug | due=2026-12-03T23:59 | due_text=kal tak | span=logging fix kal tak | tags=hinglish,elliptical,relative_date
+M wa_ik05 | 2026-12-03 11:30 | Ishaan > Kabir | Forget the logging bug, we're dropping that module.
+  C cancelled | target=kab_log | span=Forget the logging bug, we're dropping that module
+
+THREAD wa_neha_dev | source=whatsapp
+M wa_nd01 | 2026-12-03 21:30 | Dev > Neha | Screenshots bhej diye.
+  R att=dark_mode_1.png,dark_mode_2.png
+  C done | target=dev_shots | span=Screenshots bhej diye
+
+THREAD wa_kabir_dev | source=whatsapp
+M wa_kd01 | 2026-12-03 13:00 | Dev > Kabir | Bhai code review kab tak hoga?
+M wa_kd02 | 2026-12-03 13:02 | Kabir > Dev | Main shaam tak kar dunga.
+  R reply=wa_kd01
+  P kab_cr | owner=Kabir | to=Dev | action=Do code review | due=2026-12-03T18:00 | due_text=shaam tak | span=Main shaam tak kar dunga | tags=hinglish,context_action,relative_date
+M wa_kd03 | 2026-12-03 17:40 | Kabir > Dev | Review kar diya, 3 comments hain.
+  C done | target=kab_cr | span=Review kar diya
+M wa_kd04 | 2026-12-03 22:00 | Dev > Kabir | Bhai kal dark mode wali PR bhi dekh lena?
+M wa_kd05 | 2026-12-03 22:03 | Kabir > Dev | Dekhta hun, pakka nahi bol sakta.
+  N tags=hedge,hinglish
+
+THREAD em_vendor_agreement | source=email
+M em_01 | 2026-12-01 17:40 | Asha > Ravi | Hi Ravi, I will send the signed vendor agreement by Wednesday. Regards, Asha
+  R subject=Vendor agreement
+  P ash_agreement | owner=Asha | to=Ravi | action=Send signed vendor agreement | due=2026-12-02T23:59 | due_text=by Wednesday | span=I will send the signed vendor agreement by Wednesday | tags=relative_date
+M em_02 | 2026-12-02 12:10 | Asha > Ravi | Hi Ravi, signed copy attached. Thanks, Asha
+  R subject=Re: Vendor agreement | att=vendor_agreement_signed.pdf
+  C done | target=ash_agreement | span=signed copy attached
+M em_03 | 2026-12-02 12:30 | Ravi > Asha | Thanks Asha. I'll countersign and return it by Thursday EOD.
+  R subject=Re: Vendor agreement
+  P rav_counter | owner=Ravi | to=Asha | action=Countersign and return vendor agreement | due=2026-12-03T18:00 | due_text=by Thursday EOD | span=I'll countersign and return it by Thursday EOD | tags=relative_date
+M em_04 | 2026-12-03 17:20 | Ravi > Asha | Countersigned copy attached.
+  R subject=Re: Vendor agreement | att=vendor_agreement_countersigned.pdf
+  C done | target=rav_counter | span=Countersigned copy attached
+M em_05 | 2026-12-03 17:25 | Asha > Ravi | Thanks, received.
+  R subject=Re: Vendor agreement
+
+THREAD em_regression_plan | source=email
+M em_06 | 2026-12-02 09:20 | Neha > Kabir | Hi Kabir, I will share the regression plan tomorrow morning.
+  R subject=Regression plan
+  P neh_plan | owner=Neha | to=Kabir | action=Share regression plan | due=2026-12-03T12:00 | due_text=tomorrow morning | span=I will share the regression plan tomorrow morning | tags=relative_date
+M em_07 | 2026-12-02 09:45 | Kabir > Neha | Thanks. Could you also confirm the ETA for staging access?
+  R subject=Re: Regression plan
+
+THREAD em_refund | source=email
+M em_08 | 2026-12-02 14:00 | Dev > Tara | Hi Tara, please refund the duplicate payment from last week.
+  R subject=Duplicate payment
+  N tags=request
+M em_09 | 2026-12-02 14:20 | Tara > Dev | Will refund within 3 business days.
+  R subject=Re: Duplicate payment
+  P tar_refund | owner=Tara | to=Dev | action=Refund duplicate payment | due=2026-12-07T23:59 | due_text=within 3 business days | span=Will refund within 3 business days | tags=relative_date,dropped_subject
+
+THREAD em_audit | source=email
+M em_10 | 2026-12-02 15:00 | Ishaan > Asha | Hi Asha, I'll send the data audit summary by Friday.
+  R subject=Data audit
+  P ish_audit | owner=Ishaan | to=Asha | action=Send data audit summary | due=2026-12-04T23:59 | due_text=by Friday | span=I'll send the data audit summary by Friday | tags=relative_date
+M em_11 | 2026-12-03 11:20 | Asha > Ishaan | No need for the audit summary anymore, the client dropped it.
+  R subject=Re: Data audit
+  C cancelled | target=ish_audit | span=No need for the audit summary anymore
+
+THREAD em_misc | source=email
+M em_12 | 2026-12-02 16:00 | Maya > Asha | Hi Asha, I might be able to send the mockups by Friday, but I can't confirm yet.
+  R subject=Mockups
+  N tags=hedge
+M em_13 | 2026-12-02 16:30 | Ravi > Kabir | Hi Kabir, I will send the staging credentials on 4 Dec.
+  R subject=Staging credentials
+  P rav_creds | owner=Ravi | to=Kabir | action=Send staging credentials | due=2026-12-04T23:59 | due_text=on 4 Dec | span=I will send the staging credentials on 4 Dec | tags=absolute_date
+M em_14 | 2026-12-02 18:00 | Tara > Team | We'll circulate the minutes after the call.
+  R subject=Minutes
+  P tar_minutes | owner=Tara | to=Team | action=Circulate minutes | due= | due_text= | span=We'll circulate the minutes after the call | tags=collective_we,event_trigger
+M em_15 | 2026-12-03 09:10 | Dev > Asha | I'll be out tomorrow, Kabir will cover the deploy.
+  R subject=Out of office
+  N tags=third_party_plan
+M em_16 | 2026-12-03 10:00 | Maya > Ravi | Hi Ravi, can you approve my PR by tomorrow?
+  R subject=PR approval
+  N tags=request
+M em_17 | 2026-12-03 10:20 | Ravi > Maya | Will do, I'll approve it by tomorrow noon.
+  R subject=Re: PR approval
+  P rav_approve | owner=Ravi | to=Maya | action=Approve Maya's PR | due=2026-12-04T12:00 | due_text=by tomorrow noon | span=I'll approve it by tomorrow noon | tags=relative_date
+M em_18 | 2026-12-03 16:45 | Ravi > Neha | Hi Neha, RC1 is on the shared drive: drive.kite.example/rc1. Changelog attached.
+  R subject=Kite RC1 build | att=changelog_rc1.md
+  C done | target=rav_build | span=RC1 is on the shared drive
+M em_19 | 2026-12-03 19:00 | Asha > Dev | Please note the dark mode deadline has moved to Monday.
+  R subject=Dark mode bug
+  N tags=reschedule
+  C rescheduled | target=dev_dark | new_due=2026-12-07T23:59 | span=the dark mode deadline has moved to Monday
+M em_20 | 2026-12-04 09:10 | Ravi > Kabir | Hi Kabir, the staging credentials are in the vault, access granted.
+  R subject=Re: Staging credentials
+  C done | target=rav_creds | span=the staging credentials are in the vault, access granted
+M em_21 | 2026-12-04 09:30 | Kabir > Ravi | Got access, thanks.
+  R subject=Re: Staging credentials
+M em_22 | 2026-12-04 12:00 | Ravi > Asha | Hi Asha, signed NDA attached.
+  R subject=NDA | att=nda_signed.pdf
+  C done | target=rav_nda | span=signed NDA attached
+M em_23 | 2026-12-04 16:10 | Maya > Team | Hi all, final brand kit attached.
+  R subject=Final brand kit | att=brand_kit_final.zip
+  C done | target=may_kit | span=final brand kit attached
+
+THREAD call_weekly_sync | source=call | start=2026-12-03 15:00
+M ca_001 | +0 | Asha > Meeting | Okay, everyone's here. Let's do a quick release sync, then action items.
+M ca_002 | +9 | Asha > Meeting | First thing, I'll send the revised budget to everyone by tomorrow morning.
+  P ash_budget | owner=Asha | to=Meeting | action=Send revised budget to everyone | due=2026-12-04T12:00 | due_text=by tomorrow morning | span=I'll send the revised budget to everyone by tomorrow morning | tags=relative_date
+M ca_003 | +24 | Ravi > Meeting | Okay, I'll check the numbers once it arrives.
+  P rav_numbers | owner=Ravi | to=Meeting | action=Check budget numbers when received | due= | due_text= | span=I'll check the numbers once it arrives | tags=event_trigger
+M ca_004 | +38 | Neha > Meeting | Main aaj shaam tak test report share kar dungi.
+  P neh_report | owner=Neha | to=Meeting | action=Share test report | due=2026-12-03T18:00 | due_text=aaj shaam tak | span=Main aaj shaam tak test report share kar dungi | tags=hinglish,relative_date
+M ca_005 | +52 | Ravi > Meeting | The build is packaged, it's just not out yet.
+M ca_006 | +63 | Neha > Meeting | Ravi, ping me when it's out, regression is blocked until then.
+  N tags=request
+M ca_007 | +75 | Ravi > Meeting | Got it, thanks.
+M ca_008 | +90 | Kabir > Meeting | Rate limit is almost done. I'll open the hotfix PR by tomorrow noon and I'll also update the runbook by Monday.
+  P kab_pr | owner=Kabir | to=Meeting | action=Open hotfix PR | due=2026-12-04T12:00 | due_text=by tomorrow noon | span=I'll open the hotfix PR by tomorrow noon | tags=multi_promise,relative_date
+  P kab_runbook | owner=Kabir | to=Meeting | action=Update runbook | due=2026-12-07T23:59 | due_text=by Monday | span=I'll also update the runbook by Monday | tags=multi_promise,relative_date
+M ca_009 | +108 | Asha > Meeting | Good. Maya, how are the icons?
+M ca_010 | +115 | Maya > Meeting | Icons are already in the shared folder, I posted them yesterday.
+M ca_011 | +128 | Maya > Meeting | The brand kit is the only thing left. I'll email the final brand kit to the whole team by tomorrow evening.
+  P may_kit | owner=Maya | to=Meeting | action=Email final brand kit to team | due=2026-12-04T18:00 | due_text=by tomorrow evening | span=I'll email the final brand kit to the whole team by tomorrow evening | tags=relative_date
+M ca_012 | +148 | Dev > Meeting | I can take the dark mode bug, but I'm not sure about the timeline.
+  N tags=hedge
+M ca_013 | +160 | Asha > Meeting | Dev, can you commit to Friday?
+M ca_014 | +167 | Dev > Meeting | Okay, I'll fix the dark mode bug by Friday EOD.
+  P dev_dark | owner=Dev | to=Meeting | action=Fix dark mode bug | due=2026-12-04T18:00 | due_text=by Friday EOD | span=I'll fix the dark mode bug by Friday EOD | tags=relative_date
+M ca_015 | +185 | Tara > Meeting | Billing is clean. I'll send the invoices to finance on Monday morning.
+  P tar_inv | owner=Tara | to=Finance | action=Send invoices to finance | due=2026-12-07T12:00 | due_text=on Monday morning | span=I'll send the invoices to finance on Monday morning | tags=relative_date
+M ca_016 | +205 | Ishaan > Meeting | Someone needs to write the postmortem template.
+  N tags=unowned
+M ca_017 | +212 | Asha > Meeting | Ishaan, can you own that?
+M ca_018 | +219 | Ishaan > Meeting | Yes, I'll own the postmortem template and share a draft next Wednesday.
+  P ish_pm | owner=Ishaan | to=Meeting | action=Share postmortem template draft | due=2026-12-09T23:59 | due_text=next Wednesday | span=I'll own the postmortem template and share a draft next Wednesday | tags=relative_date
+M ca_019 | +232 | Asha > Meeting | Can everyone see the shared doc on screen?
+M ca_020 | +236 | Neha > Meeting | Yes, visible.
+M ca_021 | +242 | Dev > Meeting | Oh sure, I'll rewrite the whole app by tonight, easy.
+  N tags=sarcasm
+M ca_022 | +250 | Neha > Meeting | Ha. Okay, thanks Dev.
+M ca_023 | +262 | Kabir > Meeting | We should really document the rollback steps.
+  N tags=unowned
+M ca_024 | +274 | Tara > Meeting | I'll try to draft them if I get time.
+  N tags=hedge
+M ca_025 | +290 | Asha > Meeting | Quick update, finance has taken over the budget, so I'm dropping that. Actually, cancel my earlier promise about the budget.
+  C cancelled | target=ash_budget | span=cancel my earlier promise about the budget
+M ca_026 | +312 | Ravi > Meeting | Okay, so I don't need to check any numbers then.
+  C cancelled | target=rav_numbers | span=I don't need to check any numbers
+M ca_027 | +330 | Neha > Meeting | Dev, send me the screenshots of the dark mode bug please.
+  N tags=request
+M ca_028 | +338 | Dev > Meeting | Haan bhej dunga, aaj raat tak.
+  P dev_shots | owner=Dev | to=Neha | action=Send dark mode bug screenshots | due=2026-12-03T23:59 | due_text=aaj raat tak | span=bhej dunga, aaj raat tak | tags=hinglish,context_action,relative_date
+M ca_029 | +360 | Maya > Meeting | Can someone confirm the store listing is live?
+M ca_030 | +370 | Asha > Meeting | Rohan is on it, and I'll follow up with him tonight.
+  P ash_follow | owner=Asha | to=Maya | action=Follow up with Rohan on store listing | due=2026-12-03T23:59 | due_text=tonight | span=I'll follow up with him tonight | tags=relative_date
+M ca_031 | +392 | Ishaan > Meeting | I'll send the dashboard numbers after the call.
+  P ish_nums | owner=Ishaan | to=Meeting | action=Send dashboard numbers | due= | due_text= | span=I'll send the dashboard numbers after the call | tags=event_trigger
+M ca_032 | +410 | Asha > Meeting | Anything else? Otherwise let's wrap.
+M ca_033 | +418 | Kabir > Meeting | Nothing from me.
+M ca_034 | +425 | Neha > Meeting | All good here.
+M ca_035 | +440 | Asha > Meeting | Great, thanks all. Talk Monday.

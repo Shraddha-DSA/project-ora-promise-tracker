@@ -1,0 +1,5 @@
+{
+  "_comment": "Fill in from the provider's CURRENT price sheet (USD per 1,000,000 tokens) and your own hardware. Left null on purpose: this repo does not guess prices. CLI flags --price-in/--price-out/--local-watts/--kwh-price override these.",
+  "hosted": { "gemini-2.5-flash": { "input_per_mtok": null, "output_per_mtok": null, "source_url": null, "checked_on": null } },
+  "local": { "watts_under_load": null, "electricity_usd_per_kwh": null, "note": "Local inference has no API charge; this estimates electricity only (not hardware amortisation)." }
+}
